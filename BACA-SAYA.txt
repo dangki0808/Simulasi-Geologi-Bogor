@@ -1,0 +1,16 @@
+SIMULASI GEOLOGI BOGOR, CIANJUR, SUKABUMI
+=========================================
+
+Cara membuka (offline):
+1. Ekstrak (unzip) file ZIP ini.
+2. Klik dua kali index.html. Halaman terbuka di browser (disarankan Chrome, Edge, atau Firefox terbaru).
+   Semua data (citra Sentinel-2, DEM Copernicus, three.js) sudah tertanam di dalam index.html,
+   jadi tidak perlu internet. Tanpa internet, huruf memakai font bawaan komputer.
+
+Folder versi-server/:
+   Versi yang sama tetapi dengan aset terpisah (sat.jpg, dem.json, hr-*.jpg).
+   Versi ini perlu dibuka lewat web server (mis. "npx http-server" atau
+   "python -m http.server" di dalam folder itu) dan perlu internet untuk memuat three.js.
+
+Sumber data: Sentinel-2 L2A (ESA/Copernicus), Copernicus DEM GLO-30.
+Satuan geologi disederhanakan untuk tujuan edukasi, bukan untuk kajian teknis.
